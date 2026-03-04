@@ -1,4 +1,4 @@
-# Vaultwarden with Tailscale on Synology NAS
+# Vaultwarden on Synology NAS with Tailscale
 
 Self-hosting your password manager gives you full control over your data. [Vaultwarden](https://github.com/dani-garcia/vaultwarden) is a lightweight, open-source Bitwarden alternative, but it requires HTTPS to run securely. Using Tailscale, we can serve HTTPS without exposing your NAS to the internet, allowing safe remote access from any device.
 
